@@ -20,6 +20,8 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.PriorityBlockingQueue;
 import java.util.concurrent.TimeUnit;
 
+import java.io.FileWriter;
+
 public class Barman extends Thread {
 
     private final CountDownLatch startSignal;

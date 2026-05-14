@@ -6,6 +6,7 @@ SEEDS=(50 )
 S=5  
 
 mkdir -p results
+mkdir -p results_stats
 
 for patrons in "${PATRON_COUNTS[@]}"; do
     for sched in "${SCHEDULERS[@]}"; do
