@@ -47,7 +47,11 @@ public class Barman extends Thread {
 
     private final String schedulerName;
 
- 
+    // Maps for statistics
+    private ConcurrentHashMap<Integer, Long> patronArrivalTime = new ConcurrentHashMap<>();
+    private ConcurrentHashMap<Integer, Long> patronTotalWait   = new ConcurrentHashMap<>();
+    private ConcurrentHashMap<Integer, Integer> patronOrderCount = new ConcurrentHashMap<>();
+
 
  //=NO CHANGE AREA BEINGS=========================================================   
     Barman(CountDownLatch startSignal, int sAlg, int sTime) {
@@ -336,7 +340,39 @@ public class Barman extends Thread {
     
     
     private void recordCompletedOrder(DrinkOrder order) throws IOException {
-    	// THIS IS THE ONLY FUNCTION YOU MAY CHANGE
-    }
+    	long ArrivalTime = order.getArrivalTime() - SchedulingSimulation.simStartTime;
+        long StartTime = order.getServiceStartTime()  - SchedulingSimulation.simStartTime; ;
+        long CompletetionTime = order.getCompletionTime() - SchedulingSimulation.simStartTime;;
+        long responseTime = StartTime - ArrivalTime;
+        long turnaroundTime = CompletetionTime - ArrivalTime;
+        long waitingTime = turnaroundTime - order.getExecutionTime();
 
+        String runId = SchedulingSimulation.runId;
+
+        String orderFile = "results_stats/" + runId + "_orders.csv";
+        boolean orderFileExists = new java.io.File(orderFile).exists();
+
+        try (FileWriter fw = new FileWriter(orderFile, true)) { 
+            if (!orderFileExists) {
+                // Headings for the CSV file
+                fw.write("scheduler,patronId,drink,arrivalTime,serviceStart,completionTime," +
+                        "responseTime,waitingTime,turnaroundTime,queueLevel\n");
+            }
+
+            fw.write(String.format("%s,%d,%s,%d,%d,%d,%d,%d,%d,%d\n",
+                schedulerName,
+                order.getOrderer(),
+                order.getDrinkName(),
+                ArrivalTime,
+                StartTime,
+                CompletetionTime,
+                responseTime,
+                waitingTime,
+                turnaroundTime,
+                order.getQueueLevel() 
+            ));
+
+        }
+
+    }
 }

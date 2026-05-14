@@ -1,8 +1,8 @@
 #!/bin/bash
 
-PATRON_COUNTS=(10 20 30 50 100)
-SCHEDULERS=(0 1 2 3)
-SEEDS=(50 100 500 800 1000)
+PATRON_COUNTS=(10 )
+SCHEDULERS=(0 )
+SEEDS=(50 )
 S=5  
 
 mkdir -p results
