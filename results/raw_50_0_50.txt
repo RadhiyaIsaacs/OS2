@@ -1,0 +1,1066 @@
+javac -d bin src/barScheduling/*.java
+java -cp bin barScheduling.SchedulingSimulation 50 0 5 50
+------Allegra the Barman Scheduling Simulation------
+-------------- with 50 patrons---------------
+-------------- and FCFS scheduling ---------------
++0: new thirsty Patron arrived at time 68
+0: will order 3 drinks
+0: Draft Beer ordered
+---Barman preparing drink for patron 0: Draft Beer
+---Barman has made drink for patron 0: Draft Beer
+0: Draft Beer -> patron drinking
+0: Cider ordered
+---Barman preparing drink for patron 0: Cider
+---Barman has made drink for patron 0: Cider
+0: Cider -> patron drinking
+0: Martini ordered
+---Barman preparing drink for patron 0: Martini
++1: new thirsty Patron arrived at time 362
+1: will order 6 drinks
+1: Draft Beer ordered
+---Barman has made drink for patron 0: Martini
+0: Martini -> patron drinking
+---Barman preparing drink for patron 1: Draft Beer
+---Barman has made drink for patron 1: Draft Beer
+1: Draft Beer -> patron drinking
+0: completed
+1: Vodka shot ordered
+---Barman preparing drink for patron 1: Vodka shot
+---Barman has made drink for patron 1: Vodka shot
+1: Vodka shot -> patron drinking
+1: Vodka shot ordered
+---Barman preparing drink for patron 1: Vodka shot
+---Barman has made drink for patron 1: Vodka shot
+1: Vodka shot -> patron drinking
+1: Vodka shot ordered
+---Barman preparing drink for patron 1: Vodka shot
+---Barman has made drink for patron 1: Vodka shot
+1: Vodka shot -> patron drinking
+1: Cider ordered
+---Barman preparing drink for patron 1: Cider
+---Barman has made drink for patron 1: Cider
+1: Cider -> patron drinking
+1: Gin and Tonic ordered
+---Barman preparing drink for patron 1: Gin and Tonic
+---Barman has made drink for patron 1: Gin and Tonic
+1: Gin and Tonic -> patron drinking
++2: new thirsty Patron arrived at time 865
+2: will order 8 drinks
+2: Pina Colada ordered
+---Barman preparing drink for patron 2: Pina Colada
++3: new thirsty Patron arrived at time 906
+3: will order 8 drinks
+3: White Wine ordered
+1: completed
++4: new thirsty Patron arrived at time 963
+4: will order 1 drinks
+4: Beer ordered
+---Barman has made drink for patron 2: Pina Colada
+2: Pina Colada -> patron drinking
+---Barman preparing drink for patron 3: White Wine
+---Barman has made drink for patron 3: White Wine
+3: White Wine -> patron drinking
+---Barman preparing drink for patron 4: Beer
+---Barman has made drink for patron 4: Beer
+4: Beer -> patron drinking
++5: new thirsty Patron arrived at time 1046
+5: will order 8 drinks
+5: Tequila shot ordered
+---Barman preparing drink for patron 5: Tequila shot
++6: new thirsty Patron arrived at time 1059
+6: will order 7 drinks
+6: White Wine ordered
+---Barman has made drink for patron 5: Tequila shot
+5: Tequila shot -> patron drinking
++7: new thirsty Patron arrived at time 1069
+7: will order 3 drinks
+7: Martini ordered
+5: Mojito ordered
+---Barman preparing drink for patron 6: White Wine
++8: new thirsty Patron arrived at time 1080
+8: will order 2 drinks
+8: Beer ordered
+2: Beer ordered
+---Barman has made drink for patron 6: White Wine
+6: White Wine -> patron drinking
+---Barman preparing drink for patron 7: Martini
++9: new thirsty Patron arrived at time 1105
+9: will order 1 drinks
+9: White Wine ordered
+4: completed
+3: Draft Beer ordered
+---Barman has made drink for patron 7: Martini
+7: Martini -> patron drinking
+---Barman preparing drink for patron 5: Mojito
++10: new thirsty Patron arrived at time 1185
+10: will order 1 drinks
+10: White Wine ordered
+---Barman has made drink for patron 5: Mojito
+5: Mojito -> patron drinking
+6: Cider ordered
+---Barman preparing drink for patron 8: Beer
+7: Vodka shot ordered
+---Barman has made drink for patron 8: Beer
+8: Beer -> patron drinking
+---Barman preparing drink for patron 2: Beer
+---Barman has made drink for patron 2: Beer
+2: Beer -> patron drinking
+---Barman preparing drink for patron 9: White Wine
+---Barman has made drink for patron 9: White Wine
+9: White Wine -> patron drinking
+---Barman preparing drink for patron 3: Draft Beer
+5: Vodka shot ordered
+8: Beer ordered
+---Barman has made drink for patron 3: Draft Beer
+3: Draft Beer -> patron drinking
+---Barman preparing drink for patron 10: White Wine
+2: B52 ordered
+---Barman has made drink for patron 10: White Wine
+10: White Wine -> patron drinking
+---Barman preparing drink for patron 6: Cider
++11: new thirsty Patron arrived at time 1431
+11: will order 3 drinks
+11: Pina Colada ordered
+---Barman has made drink for patron 6: Cider
+6: Cider -> patron drinking
+---Barman preparing drink for patron 7: Vodka shot
+---Barman has made drink for patron 7: Vodka shot
+7: Vodka shot -> patron drinking
+7: White Wine ordered
+---Barman preparing drink for patron 5: Vodka shot
+9: completed
+3: Gin and Tonic ordered
+---Barman has made drink for patron 5: Vodka shot
+5: Vodka shot -> patron drinking
+5: Margarita ordered
+---Barman preparing drink for patron 8: Beer
++12: new thirsty Patron arrived at time 1523
+12: will order 5 drinks
+12: White Wine ordered
+---Barman has made drink for patron 8: Beer
+8: Beer -> patron drinking
+---Barman preparing drink for patron 2: B52
+6: Mojito ordered
+10: completed
+8: completed
++13: new thirsty Patron arrived at time 1643
+13: will order 1 drinks
+13: Margarita ordered
++14: new thirsty Patron arrived at time 1696
+14: will order 2 drinks
+14: Cosmopolitan ordered
+---Barman has made drink for patron 2: B52
+2: B52 -> patron drinking
+---Barman preparing drink for patron 11: Pina Colada
+2: Margarita ordered
++15: new thirsty Patron arrived at time 1783
+15: will order 8 drinks
+15: B52 ordered
+---Barman has made drink for patron 11: Pina Colada
+11: Pina Colada -> patron drinking
+---Barman preparing drink for patron 7: White Wine
+---Barman has made drink for patron 7: White Wine
+7: White Wine -> patron drinking
+---Barman preparing drink for patron 3: Gin and Tonic
++16: new thirsty Patron arrived at time 1912
+16: will order 3 drinks
+16: Beer ordered
+---Barman has made drink for patron 3: Gin and Tonic
+3: Gin and Tonic -> patron drinking
++17: new thirsty Patron arrived at time 1925
+17: will order 8 drinks
+17: Margarita ordered
+---Barman preparing drink for patron 5: Margarita
++18: new thirsty Patron arrived at time 1963
+18: will order 7 drinks
+18: B52 ordered
++19: new thirsty Patron arrived at time 1964
+19: will order 5 drinks
+19: Cider ordered
+11: Cider ordered
++20: new thirsty Patron arrived at time 1985
+20: will order 5 drinks
+20: Red Wine ordered
++21: new thirsty Patron arrived at time 1986
+21: will order 8 drinks
+21: Cider ordered
+---Barman has made drink for patron 5: Margarita
+5: Margarita -> patron drinking
+---Barman preparing drink for patron 12: White Wine
+7: completed
+3: White Wine ordered
+---Barman has made drink for patron 12: White Wine
+12: White Wine -> patron drinking
+---Barman preparing drink for patron 6: Mojito
++22: new thirsty Patron arrived at time 2069
+22: will order 1 drinks
+22: Tequila shot ordered
+5: Pina Colada ordered
+---Barman has made drink for patron 6: Mojito
+6: Mojito -> patron drinking
+---Barman preparing drink for patron 13: Margarita
++23: new thirsty Patron arrived at time 2158
+23: will order 5 drinks
+23: Beer ordered
+12: Martini ordered
+---Barman has made drink for patron 13: Margarita
+13: Margarita -> patron drinking
+---Barman preparing drink for patron 14: Cosmopolitan
+6: B52 ordered
++24: new thirsty Patron arrived at time 2233
+24: will order 8 drinks
+24: Beer ordered
+---Barman has made drink for patron 14: Cosmopolitan
+14: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 2: Margarita
+13: completed
++25: new thirsty Patron arrived at time 2306
+25: will order 7 drinks
+25: Cider ordered
+14: Gin and Tonic ordered
+---Barman has made drink for patron 2: Margarita
+2: Margarita -> patron drinking
+---Barman preparing drink for patron 15: B52
++26: new thirsty Patron arrived at time 2414
+26: will order 7 drinks
+26: Draft Beer ordered
+2: Tequila shot ordered
+---Barman has made drink for patron 15: B52
+15: B52 -> patron drinking
+---Barman preparing drink for patron 16: Beer
+15: Martini ordered
+---Barman has made drink for patron 16: Beer
+16: Beer -> patron drinking
+---Barman preparing drink for patron 17: Margarita
++27: new thirsty Patron arrived at time 2601
+27: will order 6 drinks
+27: Cosmopolitan ordered
+---Barman has made drink for patron 17: Margarita
+17: Margarita -> patron drinking
+---Barman preparing drink for patron 18: B52
+16: White Wine ordered
+17: Bloody Mary ordered
++28: new thirsty Patron arrived at time 2816
+28: will order 4 drinks
+28: Margarita ordered
++29: new thirsty Patron arrived at time 2824
+29: will order 2 drinks
+29: White Wine ordered
+---Barman has made drink for patron 18: B52
+18: B52 -> patron drinking
+---Barman preparing drink for patron 19: Cider
+18: Cider ordered
++30: new thirsty Patron arrived at time 2882
+30: will order 3 drinks
+30: Bloody Mary ordered
+---Barman has made drink for patron 19: Cider
+19: Cider -> patron drinking
+---Barman preparing drink for patron 11: Cider
+---Barman has made drink for patron 11: Cider
+11: Cider -> patron drinking
+---Barman preparing drink for patron 20: Red Wine
++31: new thirsty Patron arrived at time 2953
+31: will order 3 drinks
+31: Cider ordered
+---Barman has made drink for patron 20: Red Wine
+20: Red Wine -> patron drinking
+---Barman preparing drink for patron 21: Cider
+---Barman has made drink for patron 21: Cider
+21: Cider -> patron drinking
+---Barman preparing drink for patron 3: White Wine
+19: Pina Colada ordered
+---Barman has made drink for patron 3: White Wine
+3: White Wine -> patron drinking
++32: new thirsty Patron arrived at time 3024
+32: will order 7 drinks
+32: Beer ordered
+---Barman preparing drink for patron 22: Tequila shot
+11: Draft Beer ordered
+---Barman has made drink for patron 22: Tequila shot
+22: Tequila shot -> patron drinking
+22: completed
+---Barman preparing drink for patron 5: Pina Colada
++33: new thirsty Patron arrived at time 3063
+33: will order 1 drinks
+33: Beer ordered
+21: Martini ordered
++34: new thirsty Patron arrived at time 3091
+34: will order 6 drinks
+34: Vodka shot ordered
+20: B52 ordered
+---Barman has made drink for patron 5: Pina Colada
+5: Pina Colada -> patron drinking
+---Barman preparing drink for patron 23: Beer
+3: Gin and Tonic ordered
++35: new thirsty Patron arrived at time 3175
+35: will order 7 drinks
+35: Martini ordered
+---Barman has made drink for patron 23: Beer
+23: Beer -> patron drinking
+---Barman preparing drink for patron 12: Martini
+---Barman has made drink for patron 12: Martini
+12: Martini -> patron drinking
+---Barman preparing drink for patron 6: B52
+5: Margarita ordered
+23: B52 ordered
+12: Pina Colada ordered
++36: new thirsty Patron arrived at time 3394
+36: will order 3 drinks
+36: Vodka shot ordered
++37: new thirsty Patron arrived at time 3437
+37: will order 3 drinks
+37: White Wine ordered
+---Barman has made drink for patron 6: B52
+6: B52 -> patron drinking
+---Barman preparing drink for patron 24: Beer
+6: Beer ordered
+---Barman has made drink for patron 24: Beer
+24: Beer -> patron drinking
+---Barman preparing drink for patron 25: Cider
+---Barman has made drink for patron 25: Cider
+25: Cider -> patron drinking
+---Barman preparing drink for patron 14: Gin and Tonic
+---Barman has made drink for patron 14: Gin and Tonic
+14: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 26: Draft Beer
++38: new thirsty Patron arrived at time 3575
+38: will order 6 drinks
+38: Draft Beer ordered
+24: Cosmopolitan ordered
+25: Martini ordered
+---Barman has made drink for patron 26: Draft Beer
+26: Draft Beer -> patron drinking
+---Barman preparing drink for patron 2: Tequila shot
+---Barman has made drink for patron 2: Tequila shot
+2: Tequila shot -> patron drinking
+2: Martini ordered
+---Barman preparing drink for patron 15: Martini
+14: completed
++39: new thirsty Patron arrived at time 3680
+39: will order 5 drinks
+39: Bloody Mary ordered
++40: new thirsty Patron arrived at time 3696
+40: will order 7 drinks
+40: Beer ordered
+---Barman has made drink for patron 15: Martini
+15: Martini -> patron drinking
+---Barman preparing drink for patron 27: Cosmopolitan
+26: Bloody Mary ordered
+---Barman has made drink for patron 27: Cosmopolitan
+27: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 16: White Wine
++41: new thirsty Patron arrived at time 3789
+41: will order 4 drinks
+41: Tequila shot ordered
+---Barman has made drink for patron 16: White Wine
+16: White Wine -> patron drinking
+---Barman preparing drink for patron 17: Bloody Mary
+15: B52 ordered
++42: new thirsty Patron arrived at time 3825
+42: will order 3 drinks
+42: Cosmopolitan ordered
+27: Tequila shot ordered
+---Barman has made drink for patron 17: Bloody Mary
+17: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 28: Margarita
+16: Mojito ordered
+---Barman has made drink for patron 28: Margarita
+28: Margarita -> patron drinking
+---Barman preparing drink for patron 29: White Wine
+---Barman has made drink for patron 29: White Wine
+29: White Wine -> patron drinking
+---Barman preparing drink for patron 18: Cider
++43: new thirsty Patron arrived at time 4006
+43: will order 4 drinks
+43: Vodka shot ordered
+---Barman has made drink for patron 18: Cider
+18: Cider -> patron drinking
+---Barman preparing drink for patron 30: Bloody Mary
+17: Vodka shot ordered
+28: Gin and Tonic ordered
++44: new thirsty Patron arrived at time 4099
+44: will order 4 drinks
+44: Draft Beer ordered
+---Barman has made drink for patron 30: Bloody Mary
+30: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 31: Cider
+18: Bloody Mary ordered
+---Barman has made drink for patron 31: Cider
+31: Cider -> patron drinking
+---Barman preparing drink for patron 19: Pina Colada
+29: Red Wine ordered
++45: new thirsty Patron arrived at time 4195
+45: will order 6 drinks
+45: Martini ordered
++46: new thirsty Patron arrived at time 4226
+46: will order 4 drinks
+46: Tequila shot ordered
++47: new thirsty Patron arrived at time 4228
+47: will order 3 drinks
+47: Martini ordered
+31: Bloody Mary ordered
+---Barman has made drink for patron 19: Pina Colada
+19: Pina Colada -> patron drinking
+---Barman preparing drink for patron 32: Beer
+30: Red Wine ordered
+---Barman has made drink for patron 32: Beer
+32: Beer -> patron drinking
+---Barman preparing drink for patron 11: Draft Beer
+---Barman has made drink for patron 11: Draft Beer
+11: Draft Beer -> patron drinking
+---Barman preparing drink for patron 33: Beer
+---Barman has made drink for patron 33: Beer
+33: Beer -> patron drinking
+19: Martini ordered
+---Barman preparing drink for patron 21: Martini
+32: Vodka shot ordered
+---Barman has made drink for patron 21: Martini
+21: Martini -> patron drinking
+11: completed
+---Barman preparing drink for patron 34: Vodka shot
+---Barman has made drink for patron 34: Vodka shot
+34: Vodka shot -> patron drinking
+34: Mojito ordered
+---Barman preparing drink for patron 20: B52
+33: completed
+21: B52 ordered
+---Barman has made drink for patron 20: B52
+20: B52 -> patron drinking
+---Barman preparing drink for patron 3: Gin and Tonic
+20: Pina Colada ordered
+---Barman has made drink for patron 3: Gin and Tonic
+3: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 35: Martini
+---Barman has made drink for patron 35: Martini
+35: Martini -> patron drinking
+---Barman preparing drink for patron 5: Margarita
+3: Pina Colada ordered
+---Barman has made drink for patron 5: Margarita
+5: Margarita -> patron drinking
+---Barman preparing drink for patron 23: B52
+35: Draft Beer ordered
+5: Pina Colada ordered
+---Barman has made drink for patron 23: B52
+23: B52 -> patron drinking
+---Barman preparing drink for patron 12: Pina Colada
+23: Draft Beer ordered
+---Barman has made drink for patron 12: Pina Colada
+12: Pina Colada -> patron drinking
+---Barman preparing drink for patron 36: Vodka shot
+---Barman has made drink for patron 36: Vodka shot
+36: Vodka shot -> patron drinking
+36: Margarita ordered
+---Barman preparing drink for patron 37: White Wine
+---Barman has made drink for patron 37: White Wine
+37: White Wine -> patron drinking
+---Barman preparing drink for patron 6: Beer
+---Barman has made drink for patron 6: Beer
+6: Beer -> patron drinking
+---Barman preparing drink for patron 38: Draft Beer
+12: Martini ordered
+---Barman has made drink for patron 38: Draft Beer
+38: Draft Beer -> patron drinking
+---Barman preparing drink for patron 24: Cosmopolitan
+6: Tequila shot ordered
+37: B52 ordered
+---Barman has made drink for patron 24: Cosmopolitan
+24: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 25: Martini
++48: new thirsty Patron arrived at time 5388
+48: will order 3 drinks
+48: B52 ordered
+38: White Wine ordered
+24: Vodka shot ordered
+---Barman has made drink for patron 25: Martini
+25: Martini -> patron drinking
+---Barman preparing drink for patron 2: Martini
+---Barman has made drink for patron 2: Martini
+2: Martini -> patron drinking
+---Barman preparing drink for patron 39: Bloody Mary
+25: Mojito ordered
++49: new thirsty Patron arrived at time 5566
+49: will order 2 drinks
+49: Draft Beer ordered
+---Barman has made drink for patron 39: Bloody Mary
+39: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 40: Beer
+---Barman has made drink for patron 40: Beer
+40: Beer -> patron drinking
+2: B52 ordered
+---Barman preparing drink for patron 26: Bloody Mary
+---Barman has made drink for patron 26: Bloody Mary
+26: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 41: Tequila shot
+40: Pina Colada ordered
+---Barman has made drink for patron 41: Tequila shot
+41: Tequila shot -> patron drinking
+41: Red Wine ordered
+---Barman preparing drink for patron 15: B52
+39: Vodka shot ordered
+26: White Wine ordered
+---Barman has made drink for patron 15: B52
+15: B52 -> patron drinking
+---Barman preparing drink for patron 42: Cosmopolitan
+15: Margarita ordered
+---Barman has made drink for patron 42: Cosmopolitan
+42: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 27: Tequila shot
+---Barman has made drink for patron 27: Tequila shot
+27: Tequila shot -> patron drinking
+27: Cosmopolitan ordered
+---Barman preparing drink for patron 16: Mojito
+42: Tequila shot ordered
+---Barman has made drink for patron 16: Mojito
+16: Mojito -> patron drinking
+---Barman preparing drink for patron 43: Vodka shot
+---Barman has made drink for patron 43: Vodka shot
+43: Vodka shot -> patron drinking
+43: Pina Colada ordered
+---Barman preparing drink for patron 17: Vodka shot
+---Barman has made drink for patron 17: Vodka shot
+17: Vodka shot -> patron drinking
+17: Pina Colada ordered
+---Barman preparing drink for patron 28: Gin and Tonic
+---Barman has made drink for patron 28: Gin and Tonic
+28: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 44: Draft Beer
+16: completed
+---Barman has made drink for patron 44: Draft Beer
+44: Draft Beer -> patron drinking
+---Barman preparing drink for patron 18: Bloody Mary
+28: Martini ordered
+---Barman has made drink for patron 18: Bloody Mary
+18: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 29: Red Wine
+44: B52 ordered
+---Barman has made drink for patron 29: Red Wine
+29: Red Wine -> patron drinking
+---Barman preparing drink for patron 45: Martini
+---Barman has made drink for patron 45: Martini
+45: Martini -> patron drinking
+---Barman preparing drink for patron 46: Tequila shot
+---Barman has made drink for patron 46: Tequila shot
+46: Tequila shot -> patron drinking
+46: Tequila shot ordered
+---Barman preparing drink for patron 47: Martini
+18: Martini ordered
+29: completed
+---Barman has made drink for patron 47: Martini
+47: Martini -> patron drinking
+---Barman preparing drink for patron 31: Bloody Mary
+45: B52 ordered
+---Barman has made drink for patron 31: Bloody Mary
+31: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 30: Red Wine
+---Barman has made drink for patron 30: Red Wine
+30: Red Wine -> patron drinking
+47: Tequila shot ordered
+---Barman preparing drink for patron 19: Martini
+---Barman has made drink for patron 19: Martini
+19: Martini -> patron drinking
+---Barman preparing drink for patron 32: Vodka shot
+---Barman has made drink for patron 32: Vodka shot
+32: Vodka shot -> patron drinking
+32: Bloody Mary ordered
+---Barman preparing drink for patron 34: Mojito
+31: White Wine ordered
+30: Tequila shot ordered
+---Barman has made drink for patron 34: Mojito
+34: Mojito -> patron drinking
+19: Gin and Tonic ordered
+---Barman preparing drink for patron 21: B52
+34: Beer ordered
+---Barman has made drink for patron 21: B52
+21: B52 -> patron drinking
+---Barman preparing drink for patron 20: Pina Colada
+21: Tequila shot ordered
+---Barman has made drink for patron 20: Pina Colada
+20: Pina Colada -> patron drinking
+---Barman preparing drink for patron 3: Pina Colada
+---Barman has made drink for patron 3: Pina Colada
+3: Pina Colada -> patron drinking
+---Barman preparing drink for patron 35: Draft Beer
+20: Draft Beer ordered
+---Barman has made drink for patron 35: Draft Beer
+35: Draft Beer -> patron drinking
+---Barman preparing drink for patron 5: Pina Colada
+3: Gin and Tonic ordered
+35: Vodka shot ordered
+---Barman has made drink for patron 5: Pina Colada
+5: Pina Colada -> patron drinking
+---Barman preparing drink for patron 23: Draft Beer
+---Barman has made drink for patron 23: Draft Beer
+23: Draft Beer -> patron drinking
+---Barman preparing drink for patron 36: Margarita
+5: Cider ordered
+---Barman has made drink for patron 36: Margarita
+36: Margarita -> patron drinking
+---Barman preparing drink for patron 12: Martini
+23: Bloody Mary ordered
+---Barman has made drink for patron 12: Martini
+12: Martini -> patron drinking
+---Barman preparing drink for patron 6: Tequila shot
+36: Draft Beer ordered
+---Barman has made drink for patron 6: Tequila shot
+6: Tequila shot -> patron drinking
+6: B52 ordered
+---Barman preparing drink for patron 37: B52
+12: Martini ordered
+---Barman has made drink for patron 37: B52
+37: B52 -> patron drinking
+---Barman preparing drink for patron 48: B52
+37: Beer ordered
+---Barman has made drink for patron 48: B52
+48: B52 -> patron drinking
+---Barman preparing drink for patron 38: White Wine
+48: Gin and Tonic ordered
+---Barman has made drink for patron 38: White Wine
+38: White Wine -> patron drinking
+---Barman preparing drink for patron 24: Vodka shot
+---Barman has made drink for patron 24: Vodka shot
+24: Vodka shot -> patron drinking
+24: B52 ordered
+---Barman preparing drink for patron 25: Mojito
+---Barman has made drink for patron 25: Mojito
+25: Mojito -> patron drinking
+---Barman preparing drink for patron 49: Draft Beer
+38: Gin and Tonic ordered
+---Barman has made drink for patron 49: Draft Beer
+49: Draft Beer -> patron drinking
+---Barman preparing drink for patron 2: B52
+25: Gin and Tonic ordered
+49: B52 ordered
+---Barman has made drink for patron 2: B52
+2: B52 -> patron drinking
+---Barman preparing drink for patron 40: Pina Colada
+2: Mojito ordered
+---Barman has made drink for patron 40: Pina Colada
+40: Pina Colada -> patron drinking
+---Barman preparing drink for patron 41: Red Wine
+---Barman has made drink for patron 41: Red Wine
+41: Red Wine -> patron drinking
+---Barman preparing drink for patron 39: Vodka shot
+---Barman has made drink for patron 39: Vodka shot
+39: Vodka shot -> patron drinking
+39: Gin and Tonic ordered
+---Barman preparing drink for patron 26: White Wine
+---Barman has made drink for patron 26: White Wine
+26: White Wine -> patron drinking
+---Barman preparing drink for patron 15: Margarita
+40: Red Wine ordered
+---Barman has made drink for patron 15: Margarita
+15: Margarita -> patron drinking
+---Barman preparing drink for patron 27: Cosmopolitan
+41: Martini ordered
+26: Cosmopolitan ordered
+---Barman has made drink for patron 27: Cosmopolitan
+27: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 42: Tequila shot
+15: Gin and Tonic ordered
+---Barman has made drink for patron 42: Tequila shot
+42: Tequila shot -> patron drinking
+42: Cider ordered
+---Barman preparing drink for patron 43: Pina Colada
+27: Pina Colada ordered
+---Barman has made drink for patron 43: Pina Colada
+43: Pina Colada -> patron drinking
+---Barman preparing drink for patron 17: Pina Colada
+---Barman has made drink for patron 17: Pina Colada
+17: Pina Colada -> patron drinking
+---Barman preparing drink for patron 28: Martini
+43: Cider ordered
+---Barman has made drink for patron 28: Martini
+28: Martini -> patron drinking
+---Barman preparing drink for patron 44: B52
+17: Red Wine ordered
+28: Margarita ordered
+---Barman has made drink for patron 44: B52
+44: B52 -> patron drinking
+---Barman preparing drink for patron 46: Tequila shot
+44: Bloody Mary ordered
+---Barman has made drink for patron 46: Tequila shot
+46: Tequila shot -> patron drinking
+46: Draft Beer ordered
+---Barman preparing drink for patron 18: Martini
+---Barman has made drink for patron 18: Martini
+18: Martini -> patron drinking
+---Barman preparing drink for patron 45: B52
+18: Pina Colada ordered
+---Barman has made drink for patron 45: B52
+45: B52 -> patron drinking
+---Barman preparing drink for patron 47: Tequila shot
+45: Gin and Tonic ordered
+---Barman has made drink for patron 47: Tequila shot
+47: Tequila shot -> patron drinking
+47: Vodka shot ordered
+---Barman preparing drink for patron 32: Bloody Mary
+---Barman has made drink for patron 32: Bloody Mary
+32: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 31: White Wine
+---Barman has made drink for patron 31: White Wine
+31: White Wine -> patron drinking
+---Barman preparing drink for patron 30: Tequila shot
+---Barman has made drink for patron 30: Tequila shot
+30: Tequila shot -> patron drinking
+30: completed
+---Barman preparing drink for patron 19: Gin and Tonic
+---Barman has made drink for patron 19: Gin and Tonic
+19: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 34: Beer
+---Barman has made drink for patron 34: Beer
+34: Beer -> patron drinking
+---Barman preparing drink for patron 21: Tequila shot
+32: Pina Colada ordered
+---Barman has made drink for patron 21: Tequila shot
+21: Tequila shot -> patron drinking
+21: B52 ordered
+---Barman preparing drink for patron 20: Draft Beer
+31: completed
+19: Vodka shot ordered
+---Barman has made drink for patron 20: Draft Beer
+20: Draft Beer -> patron drinking
+---Barman preparing drink for patron 3: Gin and Tonic
+34: B52 ordered
+---Barman has made drink for patron 3: Gin and Tonic
+3: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 35: Vodka shot
+---Barman has made drink for patron 35: Vodka shot
+35: Vodka shot -> patron drinking
+35: Cider ordered
+---Barman preparing drink for patron 5: Cider
+20: Mojito ordered
+---Barman has made drink for patron 5: Cider
+5: Cider -> patron drinking
+---Barman preparing drink for patron 23: Bloody Mary
+3: White Wine ordered
+---Barman has made drink for patron 23: Bloody Mary
+23: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 36: Draft Beer
+5: completed
+---Barman has made drink for patron 36: Draft Beer
+36: Draft Beer -> patron drinking
+---Barman preparing drink for patron 6: B52
+23: White Wine ordered
+36: completed
+---Barman has made drink for patron 6: B52
+6: B52 -> patron drinking
+---Barman preparing drink for patron 12: Martini
+6: completed
+---Barman has made drink for patron 12: Martini
+12: Martini -> patron drinking
+---Barman preparing drink for patron 37: Beer
+---Barman has made drink for patron 37: Beer
+37: Beer -> patron drinking
+---Barman preparing drink for patron 48: Gin and Tonic
+---Barman has made drink for patron 48: Gin and Tonic
+48: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 24: B52
+12: completed
+37: completed
+48: Mojito ordered
+---Barman has made drink for patron 24: B52
+24: B52 -> patron drinking
+---Barman preparing drink for patron 38: Gin and Tonic
+24: Martini ordered
+---Barman has made drink for patron 38: Gin and Tonic
+38: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 25: Gin and Tonic
+---Barman has made drink for patron 25: Gin and Tonic
+25: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 49: B52
+38: B52 ordered
+25: B52 ordered
+---Barman has made drink for patron 49: B52
+49: B52 -> patron drinking
+---Barman preparing drink for patron 2: Mojito
+49: completed
+---Barman has made drink for patron 2: Mojito
+2: Mojito -> patron drinking
+---Barman preparing drink for patron 39: Gin and Tonic
+---Barman has made drink for patron 39: Gin and Tonic
+39: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 40: Red Wine
+---Barman has made drink for patron 40: Red Wine
+40: Red Wine -> patron drinking
+---Barman preparing drink for patron 41: Martini
+2: completed
+---Barman has made drink for patron 41: Martini
+41: Martini -> patron drinking
+---Barman preparing drink for patron 26: Cosmopolitan
+39: Pina Colada ordered
+---Barman has made drink for patron 26: Cosmopolitan
+26: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 15: Gin and Tonic
+40: Pina Colada ordered
+41: Mojito ordered
+---Barman has made drink for patron 15: Gin and Tonic
+15: Gin and Tonic -> patron drinking
+26: White Wine ordered
+---Barman preparing drink for patron 42: Cider
+---Barman has made drink for patron 42: Cider
+42: Cider -> patron drinking
+---Barman preparing drink for patron 27: Pina Colada
+15: Red Wine ordered
+42: completed
+---Barman has made drink for patron 27: Pina Colada
+27: Pina Colada -> patron drinking
+---Barman preparing drink for patron 43: Cider
+---Barman has made drink for patron 43: Cider
+43: Cider -> patron drinking
+---Barman preparing drink for patron 17: Red Wine
+---Barman has made drink for patron 17: Red Wine
+17: Red Wine -> patron drinking
+---Barman preparing drink for patron 28: Margarita
+27: Cosmopolitan ordered
+43: Bloody Mary ordered
+---Barman has made drink for patron 28: Margarita
+28: Margarita -> patron drinking
+---Barman preparing drink for patron 44: Bloody Mary
+17: Cosmopolitan ordered
+---Barman has made drink for patron 44: Bloody Mary
+44: Bloody Mary -> patron drinking
+28: completed
+---Barman preparing drink for patron 46: Draft Beer
+---Barman has made drink for patron 46: Draft Beer
+46: Draft Beer -> patron drinking
+---Barman preparing drink for patron 18: Pina Colada
+44: Cosmopolitan ordered
+46: White Wine ordered
+---Barman has made drink for patron 18: Pina Colada
+18: Pina Colada -> patron drinking
+---Barman preparing drink for patron 45: Gin and Tonic
+---Barman has made drink for patron 45: Gin and Tonic
+45: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 47: Vodka shot
+---Barman has made drink for patron 47: Vodka shot
+47: Vodka shot -> patron drinking
+47: completed
+---Barman preparing drink for patron 32: Pina Colada
+18: White Wine ordered
+45: Martini ordered
+---Barman has made drink for patron 32: Pina Colada
+32: Pina Colada -> patron drinking
+---Barman preparing drink for patron 21: B52
+32: Bloody Mary ordered
+---Barman has made drink for patron 21: B52
+21: B52 -> patron drinking
+---Barman preparing drink for patron 19: Vodka shot
+21: Pina Colada ordered
+---Barman has made drink for patron 19: Vodka shot
+19: Vodka shot -> patron drinking
+19: completed
+---Barman preparing drink for patron 34: B52
+---Barman has made drink for patron 34: B52
+34: B52 -> patron drinking
+---Barman preparing drink for patron 35: Cider
+34: Mojito ordered
+---Barman has made drink for patron 35: Cider
+35: Cider -> patron drinking
+---Barman preparing drink for patron 20: Mojito
+---Barman has made drink for patron 20: Mojito
+20: Mojito -> patron drinking
+---Barman preparing drink for patron 3: White Wine
+35: Red Wine ordered
+---Barman has made drink for patron 3: White Wine
+3: White Wine -> patron drinking
+---Barman preparing drink for patron 23: White Wine
+---Barman has made drink for patron 23: White Wine
+23: White Wine -> patron drinking
+---Barman preparing drink for patron 48: Mojito
+20: completed
+---Barman has made drink for patron 48: Mojito
+48: Mojito -> patron drinking
+---Barman preparing drink for patron 24: Martini
+3: completed
+---Barman has made drink for patron 24: Martini
+24: Martini -> patron drinking
+23: completed
+---Barman preparing drink for patron 38: B52
+48: completed
+24: Vodka shot ordered
+---Barman has made drink for patron 38: B52
+38: B52 -> patron drinking
+---Barman preparing drink for patron 25: B52
+38: Cosmopolitan ordered
+---Barman has made drink for patron 25: B52
+25: B52 -> patron drinking
+---Barman preparing drink for patron 39: Pina Colada
+25: Vodka shot ordered
+---Barman has made drink for patron 39: Pina Colada
+39: Pina Colada -> patron drinking
+---Barman preparing drink for patron 40: Pina Colada
+---Barman has made drink for patron 40: Pina Colada
+40: Pina Colada -> patron drinking
+---Barman preparing drink for patron 41: Mojito
+39: Gin and Tonic ordered
+---Barman has made drink for patron 41: Mojito
+41: Mojito -> patron drinking
+---Barman preparing drink for patron 26: White Wine
+---Barman has made drink for patron 26: White Wine
+26: White Wine -> patron drinking
+---Barman preparing drink for patron 15: Red Wine
+40: White Wine ordered
+---Barman has made drink for patron 15: Red Wine
+15: Red Wine -> patron drinking
+---Barman preparing drink for patron 27: Cosmopolitan
+41: completed
+---Barman has made drink for patron 27: Cosmopolitan
+27: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 43: Bloody Mary
+26: Bloody Mary ordered
+27: Draft Beer ordered
+---Barman has made drink for patron 43: Bloody Mary
+43: Bloody Mary -> patron drinking
+15: Beer ordered
+---Barman preparing drink for patron 17: Cosmopolitan
+---Barman has made drink for patron 17: Cosmopolitan
+17: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 44: Cosmopolitan
+17: White Wine ordered
+---Barman has made drink for patron 44: Cosmopolitan
+44: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 46: White Wine
+43: completed
+---Barman has made drink for patron 46: White Wine
+46: White Wine -> patron drinking
+---Barman preparing drink for patron 18: White Wine
+44: completed
+---Barman has made drink for patron 18: White Wine
+18: White Wine -> patron drinking
+---Barman preparing drink for patron 45: Martini
+---Barman has made drink for patron 45: Martini
+45: Martini -> patron drinking
+---Barman preparing drink for patron 32: Bloody Mary
+46: completed
+---Barman has made drink for patron 32: Bloody Mary
+32: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 21: Pina Colada
+18: Red Wine ordered
+45: Vodka shot ordered
+---Barman has made drink for patron 21: Pina Colada
+21: Pina Colada -> patron drinking
+---Barman preparing drink for patron 34: Mojito
+32: Vodka shot ordered
+---Barman has made drink for patron 34: Mojito
+34: Mojito -> patron drinking
+---Barman preparing drink for patron 35: Red Wine
+---Barman has made drink for patron 35: Red Wine
+35: Red Wine -> patron drinking
+---Barman preparing drink for patron 24: Vodka shot
+21: Cider ordered
+---Barman has made drink for patron 24: Vodka shot
+24: Vodka shot -> patron drinking
+24: White Wine ordered
+---Barman preparing drink for patron 38: Cosmopolitan
+34: Mojito ordered
+---Barman has made drink for patron 38: Cosmopolitan
+38: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 25: Vodka shot
+---Barman has made drink for patron 25: Vodka shot
+25: Vodka shot -> patron drinking
+25: Mojito ordered
+---Barman preparing drink for patron 39: Gin and Tonic
+38: Martini ordered
+35: B52 ordered
+---Barman has made drink for patron 39: Gin and Tonic
+39: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 40: White Wine
+---Barman has made drink for patron 40: White Wine
+40: White Wine -> patron drinking
+---Barman preparing drink for patron 26: Bloody Mary
+---Barman has made drink for patron 26: Bloody Mary
+26: Bloody Mary -> patron drinking
+39: completed
+---Barman preparing drink for patron 27: Draft Beer
+---Barman has made drink for patron 27: Draft Beer
+27: Draft Beer -> patron drinking
+---Barman preparing drink for patron 15: Beer
+40: Bloody Mary ordered
+---Barman has made drink for patron 15: Beer
+15: Beer -> patron drinking
+---Barman preparing drink for patron 17: White Wine
+---Barman has made drink for patron 17: White Wine
+17: White Wine -> patron drinking
+---Barman preparing drink for patron 18: Red Wine
+---Barman has made drink for patron 18: Red Wine
+18: Red Wine -> patron drinking
+26: B52 ordered
+---Barman preparing drink for patron 45: Vodka shot
+27: completed
+---Barman has made drink for patron 45: Vodka shot
+45: Vodka shot -> patron drinking
+45: Red Wine ordered
+---Barman preparing drink for patron 32: Vodka shot
+15: Cosmopolitan ordered
+---Barman has made drink for patron 32: Vodka shot
+32: Vodka shot -> patron drinking
+32: Cosmopolitan ordered
+---Barman preparing drink for patron 21: Cider
+---Barman has made drink for patron 21: Cider
+21: Cider -> patron drinking
+---Barman preparing drink for patron 24: White Wine
+---Barman has made drink for patron 24: White Wine
+24: White Wine -> patron drinking
+---Barman preparing drink for patron 34: Mojito
+17: Tequila shot ordered
+18: completed
+21: Margarita ordered
+---Barman has made drink for patron 34: Mojito
+34: Mojito -> patron drinking
+---Barman preparing drink for patron 25: Mojito
+24: Vodka shot ordered
+---Barman has made drink for patron 25: Mojito
+25: Mojito -> patron drinking
+---Barman preparing drink for patron 38: Martini
+34: completed
+---Barman has made drink for patron 38: Martini
+38: Martini -> patron drinking
+---Barman preparing drink for patron 35: B52
+25: completed
+38: completed
+---Barman has made drink for patron 35: B52
+35: B52 -> patron drinking
+---Barman preparing drink for patron 40: Bloody Mary
+35: Margarita ordered
+---Barman has made drink for patron 40: Bloody Mary
+40: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 26: B52
+40: Bloody Mary ordered
+---Barman has made drink for patron 26: B52
+26: B52 -> patron drinking
+---Barman preparing drink for patron 45: Red Wine
+26: completed
+---Barman has made drink for patron 45: Red Wine
+45: Red Wine -> patron drinking
+---Barman preparing drink for patron 15: Cosmopolitan
+---Barman has made drink for patron 15: Cosmopolitan
+15: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 32: Cosmopolitan
+15: completed
+---Barman has made drink for patron 32: Cosmopolitan
+32: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 17: Tequila shot
+45: completed
+---Barman has made drink for patron 17: Tequila shot
+17: Tequila shot -> patron drinking
+17: completed
+---Barman preparing drink for patron 21: Margarita
+32: completed
+---Barman has made drink for patron 21: Margarita
+21: Margarita -> patron drinking
+---Barman preparing drink for patron 24: Vodka shot
+---Barman has made drink for patron 24: Vodka shot
+24: Vodka shot -> patron drinking
+24: completed
+---Barman preparing drink for patron 35: Margarita
+21: completed
+---Barman has made drink for patron 35: Margarita
+35: Margarita -> patron drinking
+---Barman preparing drink for patron 40: Bloody Mary
+---Barman has made drink for patron 40: Bloody Mary
+40: Bloody Mary -> patron drinking
+35: completed
+40: completed
+------Waiting for Barman------
+---Barman is packing up
+------Bar closed------
