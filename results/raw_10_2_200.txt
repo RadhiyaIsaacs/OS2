@@ -1,0 +1,234 @@
+javac -d bin src/barScheduling/*.java
+java -cp bin barScheduling.SchedulingSimulation 10 2 5 200
+------Allegra the Barman Scheduling Simulation------
+-------------- with 10 patrons---------------
+-------------- and PRIORITY scheduling ---------------
++0: new thirsty Patron arrived at time 1739
+0: will order 8 drinks
+0: B52 ordered
+---Barman preparing drink for patron 0: B52 with priority 0
+---Barman has made drink for patron 0: B52
+0: B52 -> patron drinking
+0: Vodka shot ordered
+---Barman preparing drink for patron 0: Vodka shot with priority 0
+---Barman has made drink for patron 0: Vodka shot
+0: Vodka shot -> patron drinking
+0: Vodka shot ordered
+---Barman preparing drink for patron 0: Vodka shot with priority 0
++1: new thirsty Patron arrived at time 2003
+1: will order 5 drinks
+1: Cider ordered
+---Barman has made drink for patron 0: Vodka shot
+0: Vodka shot -> patron drinking
+0: Draft Beer ordered
+---Barman preparing drink for patron 0: Draft Beer with priority 0
+---Barman has made drink for patron 0: Draft Beer
+0: Draft Beer -> patron drinking
+---Barman preparing drink for patron 1: Cider with priority 1
+---Barman has made drink for patron 1: Cider
+1: Cider -> patron drinking
+0: Mojito ordered
+---Barman preparing drink for patron 0: Mojito with priority 0
+1: Cosmopolitan ordered
+---Barman has made drink for patron 0: Mojito
+0: Mojito -> patron drinking
+---Barman preparing drink for patron 1: Cosmopolitan with priority 1
+---Barman has made drink for patron 1: Cosmopolitan
+1: Cosmopolitan -> patron drinking
+0: B52 ordered
+---Barman preparing drink for patron 0: B52 with priority 0
+1: Pina Colada ordered
++2: new thirsty Patron arrived at time 2461
+2: will order 8 drinks
+2: Draft Beer ordered
++3: new thirsty Patron arrived at time 2554
+3: will order 6 drinks
+3: Martini ordered
+---Barman has made drink for patron 0: B52
+0: B52 -> patron drinking
+---Barman preparing drink for patron 1: Pina Colada with priority 1
+0: B52 ordered
+---Barman has made drink for patron 1: Pina Colada
+1: Pina Colada -> patron drinking
+---Barman preparing drink for patron 0: B52 with priority 0
+1: Beer ordered
+---Barman has made drink for patron 0: B52
+0: B52 -> patron drinking
+---Barman preparing drink for patron 1: Beer with priority 1
+0: Tequila shot ordered
+---Barman has made drink for patron 1: Beer
+1: Beer -> patron drinking
+---Barman preparing drink for patron 0: Tequila shot with priority 0
+---Barman has made drink for patron 0: Tequila shot
+0: Tequila shot -> patron drinking
+0: completed
+---Barman preparing drink for patron 2: Draft Beer with priority 2
+---Barman has made drink for patron 2: Draft Beer
+2: Draft Beer -> patron drinking
+---Barman preparing drink for patron 3: Martini with priority 3
+1: B52 ordered
+---Barman has made drink for patron 3: Martini
+3: Martini -> patron drinking
+---Barman preparing drink for patron 1: B52 with priority 1
+2: Draft Beer ordered
+3: Beer ordered
+---Barman has made drink for patron 1: B52
+1: B52 -> patron drinking
+---Barman preparing drink for patron 2: Draft Beer with priority 2
+1: completed
++4: new thirsty Patron arrived at time 3285
+4: will order 6 drinks
+4: Cosmopolitan ordered
++5: new thirsty Patron arrived at time 3300
+5: will order 3 drinks
+5: Bloody Mary ordered
+---Barman has made drink for patron 2: Draft Beer
+2: Draft Beer -> patron drinking
+---Barman preparing drink for patron 3: Beer with priority 3
+---Barman has made drink for patron 3: Beer
+3: Beer -> patron drinking
++6: new thirsty Patron arrived at time 3340
+6: will order 7 drinks
+6: Pina Colada ordered
++7: new thirsty Patron arrived at time 3342
+7: will order 4 drinks
+7: Bloody Mary ordered
+---Barman preparing drink for patron 4: Cosmopolitan with priority 4
+2: Red Wine ordered
+---Barman has made drink for patron 4: Cosmopolitan
+4: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 2: Red Wine with priority 2
+3: Tequila shot ordered
+---Barman has made drink for patron 2: Red Wine
+2: Red Wine -> patron drinking
+---Barman preparing drink for patron 3: Tequila shot with priority 3
++8: new thirsty Patron arrived at time 3454
+8: will order 1 drinks
+8: Red Wine ordered
+4: Cosmopolitan ordered
+---Barman has made drink for patron 3: Tequila shot
+3: Tequila shot -> patron drinking
+3: Vodka shot ordered
+---Barman preparing drink for patron 3: Vodka shot with priority 3
+---Barman has made drink for patron 3: Vodka shot
+3: Vodka shot -> patron drinking
+3: Margarita ordered
+---Barman preparing drink for patron 3: Margarita with priority 3
++9: new thirsty Patron arrived at time 3571
+9: will order 1 drinks
+9: Draft Beer ordered
+---Barman has made drink for patron 3: Margarita
+3: Margarita -> patron drinking
+---Barman preparing drink for patron 4: Cosmopolitan with priority 4
+2: White Wine ordered
+---Barman has made drink for patron 4: Cosmopolitan
+4: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 2: White Wine with priority 2
+3: Pina Colada ordered
+---Barman has made drink for patron 2: White Wine
+2: White Wine -> patron drinking
+---Barman preparing drink for patron 3: Pina Colada with priority 3
+4: B52 ordered
+---Barman has made drink for patron 3: Pina Colada
+3: Pina Colada -> patron drinking
+---Barman preparing drink for patron 4: B52 with priority 4
+2: Pina Colada ordered
+3: completed
+---Barman has made drink for patron 4: B52
+4: B52 -> patron drinking
+---Barman preparing drink for patron 2: Pina Colada with priority 2
+4: Draft Beer ordered
+---Barman has made drink for patron 2: Pina Colada
+2: Pina Colada -> patron drinking
+---Barman preparing drink for patron 4: Draft Beer with priority 4
+---Barman has made drink for patron 4: Draft Beer
+4: Draft Beer -> patron drinking
+---Barman preparing drink for patron 5: Bloody Mary with priority 5
+2: White Wine ordered
+---Barman has made drink for patron 5: Bloody Mary
+5: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 2: White Wine with priority 2
+4: Cosmopolitan ordered
+---Barman has made drink for patron 2: White Wine
+2: White Wine -> patron drinking
+---Barman preparing drink for patron 4: Cosmopolitan with priority 4
+---Barman has made drink for patron 4: Cosmopolitan
+4: Cosmopolitan -> patron drinking
+---Barman preparing drink for patron 6: Pina Colada with priority 6
+5: Gin and Tonic ordered
+4: Bloody Mary ordered
+2: Cider ordered
+---Barman has made drink for patron 6: Pina Colada
+6: Pina Colada -> patron drinking
+---Barman preparing drink for patron 2: Cider with priority 2
+---Barman has made drink for patron 2: Cider
+2: Cider -> patron drinking
+---Barman preparing drink for patron 4: Bloody Mary with priority 4
+---Barman has made drink for patron 4: Bloody Mary
+4: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 5: Gin and Tonic with priority 5
+6: Cosmopolitan ordered
+2: Cider ordered
+---Barman has made drink for patron 5: Gin and Tonic
+5: Gin and Tonic -> patron drinking
+---Barman preparing drink for patron 2: Cider with priority 2
+---Barman has made drink for patron 2: Cider
+2: Cider -> patron drinking
+---Barman preparing drink for patron 6: Cosmopolitan with priority 6
+---Barman has made drink for patron 6: Cosmopolitan
+6: Cosmopolitan -> patron drinking
+4: completed
+---Barman preparing drink for patron 7: Bloody Mary with priority 7
+5: Martini ordered
+2: completed
+6: Vodka shot ordered
+---Barman has made drink for patron 7: Bloody Mary
+7: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 5: Martini with priority 5
+---Barman has made drink for patron 5: Martini
+5: Martini -> patron drinking
+---Barman preparing drink for patron 6: Vodka shot with priority 6
+---Barman has made drink for patron 6: Vodka shot
+6: Vodka shot -> patron drinking
+6: Bloody Mary ordered
+---Barman preparing drink for patron 6: Bloody Mary with priority 6
+7: Martini ordered
+---Barman has made drink for patron 6: Bloody Mary
+6: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 7: Martini with priority 7
+5: completed
+---Barman has made drink for patron 7: Martini
+7: Martini -> patron drinking
+---Barman preparing drink for patron 8: Red Wine with priority 8
+---Barman has made drink for patron 8: Red Wine
+8: Red Wine -> patron drinking
+---Barman preparing drink for patron 9: Draft Beer with priority 9
+6: Beer ordered
+---Barman has made drink for patron 9: Draft Beer
+9: Draft Beer -> patron drinking
+---Barman preparing drink for patron 6: Beer with priority 6
+7: Draft Beer ordered
+---Barman has made drink for patron 6: Beer
+6: Beer -> patron drinking
+---Barman preparing drink for patron 7: Draft Beer with priority 7
+---Barman has made drink for patron 7: Draft Beer
+7: Draft Beer -> patron drinking
+8: completed
+9: completed
+6: Bloody Mary ordered
+---Barman preparing drink for patron 6: Bloody Mary with priority 6
+7: Cosmopolitan ordered
+---Barman has made drink for patron 6: Bloody Mary
+6: Bloody Mary -> patron drinking
+---Barman preparing drink for patron 7: Cosmopolitan with priority 7
+---Barman has made drink for patron 7: Cosmopolitan
+7: Cosmopolitan -> patron drinking
+7: completed
+6: Cosmopolitan ordered
+---Barman preparing drink for patron 6: Cosmopolitan with priority 6
+---Barman has made drink for patron 6: Cosmopolitan
+6: Cosmopolitan -> patron drinking
+6: completed
+------Waiting for Barman------
+---Barman is packing up
+------Bar closed------
