@@ -344,9 +344,9 @@ public class Barman extends Thread {
     private void recordCompletedOrder(DrinkOrder order) throws IOException {
     	long ArrivalTime = order.getArrivalTime() - SchedulingSimulation.simStartTime;
         long StartTime = order.getServiceStartTime()  - SchedulingSimulation.simStartTime; ;
-        long CompletetionTime = order.getCompletionTime() - SchedulingSimulation.simStartTime;;
+        long completionTime = order.getCompletionTime() - SchedulingSimulation.simStartTime;;
         long responseTime = StartTime - ArrivalTime;
-        long turnaroundTime = CompletetionTime - ArrivalTime;
+        long turnaroundTime = completionTime - ArrivalTime;
         long waitingTime = turnaroundTime - order.getExecutionTime();
 
         String runId = SchedulingSimulation.runId;
@@ -357,55 +357,26 @@ public class Barman extends Thread {
         try (FileWriter fw = new FileWriter(orderFile, true)) { 
             if (!orderFileExists) {
                 // Headings for the CSV file
-                fw.write("scheduler,patronId,drink,arrivalTime,serviceStart,completionTime," +
-                        "responseTime,waitingTime,turnaroundTime,queueLevel\n");
+                fw.write("runId,scheduler,patronId,drink,arrivalTime,serviceStart,completionTime,executionTime,responseTime,waitingTime,turnaroundTime,queueLevel\n");
             }
 
-            fw.write(String.format("%s,%d,%s,%d,%d,%d,%d,%d,%d,%d\n",
+            fw.write(String.format(
+                "%s,%s,%d,%s,%d,%d,%d,%d,%d,%d,%d,%d\n",
+                runId,
                 schedulerName,
                 order.getOrderer(),
                 order.getDrinkName(),
                 ArrivalTime,
                 StartTime,
-                CompletetionTime,
+                completionTime,
+                order.getExecutionTime(),
                 responseTime,
                 waitingTime,
                 turnaroundTime,
-                order.getQueueLevel() 
+                order.getQueueLevel()
             ));
 
         }
-
-        //get per patron stats 
-        int totalDrinksForPatron = SchedulingSimulation.drinksPerPatron[patronId];
-        int servedSoFar = patronOrderCount.get(patronId);
-        
-
-        if (servedSoFar == totalDrinksForPatron){
-            long totalWaitTime = patronTotalWait.get(patronId);
-            long averageWaitTime = totalWaitTime / totalDrinksForPatron;
-           
-
-            String patronFile = "results_stats/" + runId + "_patrons.csv";
-            boolean patronFileExists = new java.io.File(patronFile).exists();
-
-
-            try (FileWriter fw = new FileWriter(patronFile, true)) { 
-                if (!patronFileExists) {
-                    // Headings for the CSV file
-                    fw.write("scheduler,patronId,numDrinks,totalWaitTime,avgWaitTime\n");
-                }
-
-                fw.write(String.format("%s,%d,%d,%d\n",
-                    schedulerName,
-                    patronId,
-                    totalDrinksForPatron,
-                    totalWaitTime,
-                    averageWaitTime
-                ));
-            }
-        }
-
 
     }
 }
