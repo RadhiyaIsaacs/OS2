@@ -299,3 +299,7 @@ java -cp bin barScheduling.SchedulingSimulation 10 0 5 50
 ------Waiting for Barman------
 ---Barman is packing up
 ------Bar closed------
+javac -d bin src/barScheduling/*.java
+javac -d bin src/barScheduling/*.java
+javac -d bin src/barScheduling/*.java
+javac -d bin src/barScheduling/*.java

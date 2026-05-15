@@ -376,5 +376,36 @@ public class Barman extends Thread {
 
         }
 
+        //get per patron stats 
+        int totalDrinksForPatron = SchedulingSimulation.drinksPerPatron[patronId];
+        int servedSoFar = patronOrderCount.get(patronId);
+        
+
+        if (servedSoFar == totalDrinksForPatron){
+            long totalWaitTime = patronTotalWait.get(patronId);
+            long averageWaitTime = totalWaitTime / totalDrinksForPatron;
+           
+
+            String patronFile = "results_stats/" + runId + "_patrons.csv";
+            boolean patronFileExists = new java.io.File(patronFile).exists();
+
+
+            try (FileWriter fw = new FileWriter(patronFile, true)) { 
+                if (!patronFileExists) {
+                    // Headings for the CSV file
+                    fw.write("scheduler,patronId,numDrinks,totalWaitTime,avgWaitTime\n");
+                }
+
+                fw.write(String.format("%s,%d,%d,%d\n",
+                    schedulerName,
+                    patronId,
+                    totalDrinksForPatron,
+                    totalWaitTime,
+                    averageWaitTime
+                ));
+            }
+        }
+
+
     }
 }
