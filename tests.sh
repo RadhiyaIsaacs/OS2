@@ -12,7 +12,7 @@ for patrons in "${PATRON_COUNTS[@]}"; do
     for sched in "${SCHEDULERS[@]}"; do
         for seed in "${SEEDS[@]}"; do
             echo "Running: patrons=$patrons sched=$sched seed=$seed"
-            make run ARGS="$patrons $sched $S $seed" >> results/raw_${patrons}_${sched}_${seed}.txt
+            make run ARGS="$patrons $sched $S $seed" >> results/validate_${patrons}_${sched}_${seed}.txt
         done
     done
 done

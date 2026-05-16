@@ -349,9 +349,10 @@ public class Barman extends Thread {
         long turnaroundTime = completionTime - ArrivalTime;
         long waitingTime = turnaroundTime - order.getExecutionTime();
 
+        
         String runId = SchedulingSimulation.runId;
 
-        String orderFile = "results_stats/" + runId + "_orders.csv";
+        String orderFile = "results_stats/" + runId + "_validate.csv";
         boolean orderFileExists = new java.io.File(orderFile).exists();
 
         try (FileWriter fw = new FileWriter(orderFile, true)) { 

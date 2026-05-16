@@ -13,6 +13,9 @@ compile: $(BIN)
 run: compile
 	$(JAVA) -cp $(BIN) $(MAIN) $(ARGS)
 
+test:
+	./tests.sh
+
 clean:
 	rm -rf $(BIN)
 	rm -rf results
